@@ -1,18 +1,20 @@
 import type { Metadata, Viewport } from "next";
-import { Manrope, Sora } from "next/font/google";
+import localFont from "next/font/local";
 import "@/app/globals.css";
 import { siteConfig } from "@/data/site";
 
-const sora = Sora({
-  subsets: ["latin"],
+const sora = localFont({
+  src: "./fonts/sora-latin.woff2",
   display: "swap",
-  variable: "--font-sora"
+  variable: "--font-sora",
+  weight: "100 800"
 });
 
-const manrope = Manrope({
-  subsets: ["latin"],
+const manrope = localFont({
+  src: "./fonts/manrope-latin.woff2",
   display: "swap",
-  variable: "--font-manrope"
+  variable: "--font-manrope",
+  weight: "200 800"
 });
 
 export const metadata: Metadata = {

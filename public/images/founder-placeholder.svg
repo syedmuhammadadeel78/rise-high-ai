@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1000" viewBox="0 0 1000 1000" fill="none">
+  <rect width="1000" height="1000" fill="#07100C"/>
+  <circle cx="500" cy="390" r="340" fill="url(#glow)" opacity=".55"/>
+  <path d="M0 125H1000M0 250H1000M0 375H1000M0 500H1000M0 625H1000M0 750H1000M0 875H1000M125 0V1000M250 0V1000M375 0V1000M500 0V1000M625 0V1000M750 0V1000M875 0V1000" stroke="white" stroke-opacity=".025"/>
+  <circle cx="500" cy="360" r="142" fill="#111A16" stroke="white" stroke-opacity=".1" stroke-width="3"/>
+  <path d="M239 865C255 663 346 566 500 566C654 566 745 663 761 865" fill="#111A16" stroke="white" stroke-opacity=".1" stroke-width="3"/>
+  <circle cx="500" cy="360" r="118" stroke="#19C37D" stroke-opacity=".14"/>
+  <path d="M330 775C379 725 434 700 500 700C566 700 621 725 670 775" stroke="#19C37D" stroke-opacity=".18" stroke-width="2"/>
+  <rect x="426" y="831" width="148" height="34" rx="17" fill="#19C37D" fill-opacity=".1" stroke="#19C37D" stroke-opacity=".22"/>
+  <defs>
+    <radialGradient id="glow">
+      <stop stop-color="#19C37D" stop-opacity=".28"/>
+      <stop offset="1" stop-color="#19C37D" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+</svg>

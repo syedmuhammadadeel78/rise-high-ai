@@ -1,4 +1,4 @@
-import { ArrowUpRight, Linkedin, Mail, MessageCircle } from "lucide-react";
+import { ArrowUpRight, Linkedin, Mail } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Reveal } from "@/components/ui/Reveal";
 import { siteConfig } from "@/data/site";
@@ -32,12 +32,10 @@ export function Contact() {
                   Open Consultation Form <ArrowUpRight size={17} />
                 </a>
                 <a
-                  href={siteConfig.whatsapp}
-                  target="_blank"
-                  rel="noreferrer"
+                  href={`mailto:${siteConfig.email}`}
                   className="inline-flex items-center justify-center gap-2 rounded-full border border-white/15 bg-white/[0.04] px-6 py-3.5 text-sm font-semibold transition hover:bg-white/[0.08]"
                 >
-                  <MessageCircle size={17} /> WhatsApp
+                  <Mail size={17} /> Email Us
                 </a>
               </div>
               <div className="mt-8 flex justify-center gap-3">
@@ -48,6 +46,48 @@ export function Contact() {
                   <Mail size={16} />
                 </a>
               </div>
+              <dl className="mx-auto mt-5 max-w-2xl space-y-2 text-xs leading-5 text-white/45">
+                <div>
+                  <dt className="inline font-semibold text-white/60">Email: </dt>
+                  <dd className="inline">
+                    <a href={`mailto:${siteConfig.email}`} className="transition-colors hover:text-primary">
+                      {siteConfig.email}
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt className="inline font-semibold text-white/60">LinkedIn: </dt>
+                  <dd className="inline break-all">
+                    <a href={siteConfig.linkedin} target="_blank" rel="noreferrer" className="transition-colors hover:text-primary">
+                      {siteConfig.linkedin}
+                    </a>
+                  </dd>
+                </div>
+                <div>
+                  <dt className="inline font-semibold text-white/60">Consultation Form: </dt>
+                  <dd className="inline">
+                    <a href={siteConfig.consultation} target="_blank" rel="noreferrer" className="transition-colors hover:text-primary">
+                      Book a Free Consultation
+                    </a>
+                  </dd>
+                </div>
+                <div>
+    <dt className="inline font-semibold text-white/60">
+        WhatsApp:
+    </dt>
+
+    <dd className="inline">
+        <a
+            href="https://wa.me/923360505554"
+            target="_blank"
+            rel="noreferrer"
+            className="transition-colors hover:text-primary"
+        >
+            💬 Chat on WhatsApp
+        </a>
+    </dd>
+</div>
+              </dl>
             </div>
           </div>
         </Reveal>

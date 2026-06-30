@@ -3,10 +3,10 @@ export const siteConfig = {
   description:
     "Intelligent AI automation systems that save time, reduce costs, and accelerate business growth.",
   url: "https://risehighai.com",
-  email: "hello@risehighai.com",
-  whatsapp: "https://wa.me/923000000000",
-  linkedin: "https://www.linkedin.com/company/rise-high-ai",
-  consultation: "https://forms.google.com"
+  email: "info@risehighhq.com",
+  linkedin: "https://www.linkedin.com/in/syed-muhammad-adeel-a46939169",
+  consultation:
+    "https://docs.google.com/forms/d/e/1FAIpQLScAKj1a__-Ct79uCxwNiViul7107d8XIcnzALe1POUoUO16ig/viewform?usp=publish-editor"
 };
 
 export const navigation = [

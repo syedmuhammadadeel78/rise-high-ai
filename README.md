@@ -41,16 +41,19 @@ npm run build
 
 The production build is exported to the `out/` directory.
 
+Sora and Manrope are self-hosted from `app/fonts/`, so production builds do not depend
+on Google Fonts being available.
+
 ## Editing content
 
 General contact links and the website URL are in `data/site.ts`. Solution cards are in
-`data/solutions.ts`. The local assistant responses are in `data/assistant.ts`.
+`data/solutions.ts`. Founder biography, experience, skills, technology, and portrait path
+are in `data/about.ts`. The local assistant responses are in `data/assistant.ts`.
 
 Replace these starter values before publishing:
 
 - Website URL
 - Email address
-- WhatsApp number
 - LinkedIn page
 - Google Form link
 
@@ -66,6 +69,8 @@ Each project supports:
 
 ```yaml
 title:
+subtitle:
+order:
 slug:
 description:
 cover:

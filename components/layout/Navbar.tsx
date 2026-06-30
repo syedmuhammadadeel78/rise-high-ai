@@ -4,7 +4,7 @@ import { useEffect, useState } from "react";
 import { Menu, X } from "lucide-react";
 import { Container } from "@/components/ui/Container";
 import { Logo } from "@/components/ui/Logo";
-import { navigation } from "@/data/site";
+import { navigation, siteConfig } from "@/data/site";
 
 export function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -27,7 +27,7 @@ export function Navbar() {
     >
       <Container className="flex items-center justify-between">
         <a href="#top" onClick={() => setOpen(false)}>
-          <Logo />
+          <Logo useBrandMark />
         </a>
         <nav className="hidden items-center gap-7 md:flex" aria-label="Main navigation">
           {navigation.map((item) => (
@@ -42,7 +42,9 @@ export function Navbar() {
         </nav>
         <a
           className="hidden rounded-full bg-white px-5 py-2.5 text-xs font-bold text-black transition-transform hover:-translate-y-0.5 md:block"
-          href="#contact"
+          href={siteConfig.consultation}
+          target="_blank"
+          rel="noreferrer"
         >
           Book Consultation
         </a>
@@ -69,7 +71,9 @@ export function Navbar() {
           ))}
           <a
             className="mt-2 block rounded-xl bg-primary px-4 py-3 text-center text-sm font-bold text-black"
-            href="#contact"
+            href={siteConfig.consultation}
+            target="_blank"
+            rel="noreferrer"
             onClick={() => setOpen(false)}
           >
             Book Consultation

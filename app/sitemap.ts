@@ -2,12 +2,12 @@ import type { MetadataRoute } from "next";
 import { siteConfig } from "@/data/site";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return [
-    {
-      url: siteConfig.url,
+  const routes = ["", "/privacy-policy/", "/terms-and-conditions/"];
+
+  return routes.map((route) => ({
+      url: `${siteConfig.url}${route}`,
       lastModified: new Date(),
-      changeFrequency: "monthly",
-      priority: 1
-    }
-  ];
+      changeFrequency: route ? "yearly" : "monthly",
+      priority: route ? 0.4 : 1
+    }));
 }

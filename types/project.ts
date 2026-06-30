@@ -1,5 +1,7 @@
 export type Project = {
   title: string;
+  subtitle?: string;
+  order?: number;
   slug: string;
   description: string;
   cover: string;

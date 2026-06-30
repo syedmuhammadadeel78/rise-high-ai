@@ -14,5 +14,9 @@ export function getProjects(): Project[] {
       const { data } = matter(fs.readFileSync(filePath, "utf8"));
       return data as Project;
     })
-    .sort((a, b) => Number(b.year) - Number(a.year));
+    .sort((a, b) => {
+      const orderDifference =
+        (a.order ?? Number.MAX_SAFE_INTEGER) - (b.order ?? Number.MAX_SAFE_INTEGER);
+      return orderDifference || Number(b.year) - Number(a.year);
+    });
 }
