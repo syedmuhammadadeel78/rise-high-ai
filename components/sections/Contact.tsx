@@ -59,7 +59,7 @@ export function Contact() {
                   <dt className="inline font-semibold text-white/60">LinkedIn: </dt>
                   <dd className="inline break-all">
                     <a href={siteConfig.linkedin} target="_blank" rel="noreferrer" className="transition-colors hover:text-primary">
-                      {siteConfig.linkedin}
+                      connect to linkedin
                     </a>
                   </dd>
                 </div>
